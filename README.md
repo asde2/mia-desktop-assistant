@@ -17,12 +17,9 @@
 
 ## Установка
 
-Нужны Windows 10 или 11, Python 3.12 и ключ [DeepSeek API](https://platform.deepseek.com).
+Нужны Windows 10 или 11, [Python 3.12](https://www.python.org/downloads/release/python-31210/) (файл Windows installer 64-bit) и ключ [DeepSeek API](https://platform.deepseek.com).
 
-1. Установи окружение. Скачаются библиотеки, запасной голос и модель распознавания речи:
-   ```powershell
-   powershell -ExecutionPolicy Bypass -File install.ps1
-   ```
+1. Запусти `install.bat`. Скачаются библиотеки, запасной голос и модель распознавания речи.
    Установщик включает автозапуск вместе с Windows. Отключить его можно в меню Мии в трее.
 2. Скопируй `config/secret.example.json` в `config/secret.json` и впиши свой ключ. Вместо файла подойдёт переменная окружения `DEEPSEEK_API_KEY`.
 3. По желанию поставь голоса:
