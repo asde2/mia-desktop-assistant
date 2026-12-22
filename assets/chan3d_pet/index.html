@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DeepSeek-chan</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css?v=loader">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+<script>window.__petMode = true;</script>
+<style>
+  html, body { background: transparent !important; }
+  #loader, #joy, #wheel { display: none !important; }
+  canvas { background: transparent !important; }
+</style>
+
+<canvas id="view"></canvas>
+<div id="loader" aria-live="polite">
+  <svg viewBox="-64 -64 128 128" aria-hidden="true">
+    <circle r="54" class="l-track"/>
+    <circle id="loader-arc" r="54" class="l-arc" transform="rotate(-90)"/>
+  </svg>
+  <span id="loader-pct">0%</span>
+  <button id="loader-retry" type="button" aria-label="Retry">
+    <svg viewBox="-16 -16 32 32" aria-hidden="true">
+      <path d="M9.5 -3.5 A10 10 0 1 0 10 2 M10 -9 V-3 H4"/>
+    </svg>
+  </button>
+</div>
+<svg id="joy" viewBox="-76 -76 152 152" aria-hidden="true">
+  <circle r="68" class="ring"/>
+  <circle r="18" class="dead"/>
+  <line id="joy-ray" x1="0" y1="0" x2="0" y2="0" class="ray"/>
+  <circle id="joy-knob" cx="0" cy="0" r="10" class="knob"/>
+</svg>
+<svg id="wheel" viewBox="-100 -100 200 200" aria-hidden="true">
+  <circle r="92" class="w-bg"/>
+  <g id="wheel-sectors"></g>
+  <circle r="92" class="w-ring"/>
+  <circle r="28" class="w-inner"/>
+  <g class="w-center" data-expr="">
+    <circle r="27" class="w-hit"/>
+    <circle r="4" class="w-dot"/>
+  </g>
+</svg>
+<script type="module" src="app.js?v=cdn1"></script>
+</body>
+</html>
