@@ -1,0 +1,12 @@
+PySide6-Essentials>=6.6
+sounddevice>=0.4.6
+numpy>=1.26
+soundfile>=0.12
+edge-tts>=7.0
+piper-tts>=1.2
+faster-whisper>=1.0
+requests>=2.31
+keyboard>=0.13
+pytest>=8.0
+PySide6-WebEngine==6.12.1.140
+soundcard>=0.4.2
