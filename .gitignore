@@ -1,0 +1,17 @@
+# Ключ, память, дневник, переписка и личные настройки
+/config/*
+!/config/secret.example.json
+/logs/
+/music/
+.env
+
+# Скачивается установщиками
+/assets/models/
+.venv/
+
+# Служебное
+__pycache__/
+*.pyc
+.pytest_cache/
+backup_*.zip
+copy_models.bat
