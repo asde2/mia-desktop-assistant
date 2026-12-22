@@ -35,9 +35,9 @@ Out of the box Mia speaks only Russian. To add English, Chinese, Japanese, Korea
 
 1. Finish the installation above and close Mia from her tray icon.
 2. Run `install_languages.bat`. It downloads about 480 MB, so keep around 700 MB free. At the end it plays a sample of every language.
-3. Start `run.bat` again and tell her which language to use:
+3. Start `run.bat` again and type one of these in her chat window:
 
-| Language | Say or type |
+| Language | Type in the chat |
 |---|---|
 | English | `speak English` |
 | Chinese | `说中文` |
@@ -46,7 +46,7 @@ Out of the box Mia speaks only Russian. To add English, Chinese, Japanese, Korea
 | German | `sprich Deutsch` |
 | Back to Russian | `speak Russian` |
 
-You can also switch in the tray menu under "Язык" (Language). She remembers the choice after a restart.
+You can also switch in the tray menu under "Язык" (Language). **Type the first switch instead of saying it:** until then she only recognises spoken Russian. After switching she understands both the chosen language and Russian by ear. She remembers the choice after a restart.
 
 If a download fails, check that huggingface.co opens in your browser, then run `install_languages.bat` again.
 
