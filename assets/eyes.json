@@ -1,0 +1,22 @@
+{
+  "sprite": "assets/whale.png",
+  "size": [
+    434,
+    518
+  ],
+  "left": [
+    0.3986,
+    0.2992,
+    0.5092,
+    0.3726
+  ],
+  "right": [
+    0.5876,
+    0.2992,
+    0.6613,
+    0.3726
+  ],
+  "center_y": 0.3359,
+  "confidence": 0.907,
+  "method": "skin-hull face mask; vivid-blue iris blobs paired by vertical symmetry/area/X-separation; neutral-white sclera blobs attached; bbox(core)+proportional lash/skin margins; blink = 10% vertical squash around eye line with diffusion-filled lid and feathered strip"
+}
